@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Showcase30",
+  "solution_module": "Showcase30_WithProofs",
+  "theorem_names": [
+    "Tammes30.tammes_30_points"
+  ],
+  "definition_names": [
+    "Tammes30.Point",
+    "Tammes30.IsConfiguration",
+    "Tammes30.angularDistance",
+    "Tammes30.leastDistance",
+    "Tammes30.IsContact",
+    "Tammes30.Congruent",
+    "Tammes30.IsUniqueMaximizer",
+    "Tammes30.inDegrees",
+    "Tammes30.X₀",
+    "Tammes30.contacts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
